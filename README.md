@@ -1,1 +1,1 @@
-# Beautiful-Triplets-ALGO
+# Beautiful-Triplets-ALGO.This program counts the number of "beautiful triplets" in an array, where each triplet has equal differences d between consecutive elements. It uses a HashSet for fast lookups, checking for every number whether num + d and num + 2*d also exist, then outputs the total count.
